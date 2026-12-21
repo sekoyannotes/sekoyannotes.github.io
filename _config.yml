@@ -1,0 +1,13 @@
+title: Sekoyan Notes
+description: Tulisan dan cerita dari Sekoyan Notes
+lang: id
+timezone: Asia/Jakarta
+permalink: /tulisan/:title/
+exclude:
+  - README.md
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
